@@ -27,11 +27,17 @@ It visually simplifies large datasets into meaningful insights using interactive
 ✨ Key Features
 
 ✔ KPI Cards: Total Loans, Total Defaults, High-Risk Count, Avg Loan Amount
+
 ✔ Risk Analysis: Identify customers with high default probability
+
 ✔ Loan Performance Tracking: Compare approved vs. defaulted loans
+
 ✔ Customer Segmentation: Analyse customers by age, income, location, or credit score
+
 ✔ Trend Visuals: Loan disbursement trends over months/years
+
 ✔ Dynamic Filters & Slicers: Interactive drill-downs for deeper analysis
+
 ✔ Clean & Professional UI: Designed for clear and fast decision-making
 
 🛠️ Tools & Technologies
